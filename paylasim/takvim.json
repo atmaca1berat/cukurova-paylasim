@@ -1,5 +1,277 @@
 [
   {
+    "id": "dogru-yanlis-firik",
+    "zaman": "2026-12-23T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/dogru-yanlis-firik/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "not-tabak-gelir",
+    "zaman": "2026-12-23T12:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/not-tabak-gelir/gonderi.jpg"
+    ],
+    "metin": "Bizde kapıdan giren aç sayılır.\n\n“Yedim de geldim” cümlesinin geçerliliği yoktur. Tabak dolar, biter, bir daha dolar.\n\nSizi en çok kim doyurur?\n\n#sofra #misafir #evyemekleri #mutfakhalleri #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "aksama-tavuk-sote",
+    "zaman": "2026-12-23T16:30:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/aksama-tavuk-sote/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "susam-nasil-kavrulur",
+    "zaman": "2026-12-23T19:30:00+03:00",
+    "tur": "reels",
+    "medya": [
+      "paylasim/medya/susam-nasil-kavrulur/reels.mp4"
+    ],
+    "kapak": "paylasim/medya/susam-nasil-kavrulur/reels_kapak.jpg",
+    "metin": "Çiğ susamın tadı yumuşaktır. Kavrulunca başka bir şeye dönüşür.\n\n1. Tavaya yağ koymayın.\n2. Durmadan karıştırın, birkaç dakika yeter.\n3. Cevizimsi koku gelince ateşten alın.\n\nSimidin ve poğaçanın üstüne, salataya, tahinli tatlılara.\n\nSiz en çok neye serpersiniz?\n\n#susam #poğaça #simit #mutfakipuçları #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "bal-mi-recel-mi",
+    "zaman": "2026-12-24T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/bal-mi-recel-mi/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "farkli-zeytin-uzum",
+    "zaman": "2026-12-24T12:30:00+03:00",
+    "tur": "reels",
+    "medya": [
+      "paylasim/medya/farkli-zeytin-uzum/reels.mp4"
+    ],
+    "kapak": "paylasim/medya/farkli-zeytin-uzum/reels_kapak.jpg",
+    "metin": "On beş kâse zeytin, bir kâse kuru üzüm.\n\nZeytin parlak ve tuzlu, üzüm buruşuk ve tatlı. Yanlış kâseye uzanan çatal, kahvaltının tadını bir anda değiştirir.\n\nKaç saniyede ayırdınız?\n\n#dikkattesti #bulmaca #siyahzeytin #kuruüzüm #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "sayi-pirinc",
+    "zaman": "2026-12-24T16:30:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/sayi-pirinc/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "sozluk-sade-yag",
+    "zaman": "2026-12-24T19:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/sozluk-sade-yag/gonderi.jpg"
+    ],
+    "metin": "Yöresel sözlük, 1: sade yağ.\n\nTereyağı kaynatılır, süt proteininden ve suyundan ayrılır. Geriye kalan yağ dayanıklıdır, yüksek ısıda tereyağı gibi çabuk yanmaz. Pilava, hamur işine, kavurmaya girer; kızdırılıp çorbanın üstüne gezdirilir.\n\nSizde pilav neyle pişer?\n\n#sadeyağ #tereyağı #pilav #mutfakipuçları #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "menu-yilin-son-cumasi",
+    "zaman": "2026-12-25T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/menu-yilin-son-cumasi/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "nasil-kuru-nane",
+    "zaman": "2026-12-25T12:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/nasil-kuru-nane/gonderi_1.jpg",
+      "paylasim/medya/nasil-kuru-nane/gonderi_2.jpg",
+      "paylasim/medya/nasil-kuru-nane/gonderi_3.jpg",
+      "paylasim/medya/nasil-kuru-nane/gonderi_4.jpg",
+      "paylasim/medya/nasil-kuru-nane/gonderi_5.jpg"
+    ],
+    "metin": "Nanenin tavadaki işi bir iki saniye sürer.\n\nYaprak kurur, ufalanır, serinliği içinde kalır. Kızgın tereyağına atın, kokusu çıkınca ocaktan alın; fazla durursa acılaşır.\n\nSiz naneyi hangi çorbaya gezdirirsiniz?\n\n#nane #kurunane #çorba #evyemekleri #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "yakindan-karabiber",
+    "zaman": "2026-12-25T16:30:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/yakindan-karabiber/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "limon-bitti-sumak",
+    "zaman": "2026-12-25T19:30:00+03:00",
+    "tur": "reels",
+    "medya": [
+      "paylasim/medya/limon-bitti-sumak/reels.mp4"
+    ],
+    "kapak": "paylasim/medya/limon-bitti-sumak/reels_kapak.jpg",
+    "metin": "Limon bitti, misafir kapıda. Ne yapmalı? Sumak serpin.\n\nSumak ekşidir ve limonun yerini tutar, ama ekşiliği daha yumuşak ve meyvemsidir.\n\nSoğan salatasına, kebaba, mercimek köftesine serpin. Ezmenin ve humusun içine de katılır.\n\nSizin soğan salatanızda ne var?\n\n#sumak #soğansalatası #kebap #mutfakipuçları #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "fis-yilbasi-hazirligi",
+    "zaman": "2026-12-26T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/fis-yilbasi-hazirligi/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "bogurtlen-receli",
+    "zaman": "2026-12-26T12:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/bogurtlen-receli/gonderi.jpg"
+    ],
+    "metin": "Tatlıyla ekşi arasında: böğürtlen reçeli.\n\nRengi koyu mor. Kahvaltıda ekmeğin üstüne, öğleden sonra yoğurdun içine.\n\nSiz reçelde tatlıyı mı seversiniz, ekşiyi mi?\n\n#böğürtlenreçeli #böğürtlen #reçel #kahvaltı #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "raf-yesil-mercimek",
+    "zaman": "2026-12-26T16:30:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/raf-yesil-mercimek/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "uc-sofra-tuzlu-yogurt",
+    "zaman": "2026-12-26T19:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_1.jpg",
+      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_2.jpg",
+      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_3.jpg",
+      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_4.jpg",
+      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_5.jpg"
+    ],
+    "metin": "Tuzlu yoğurt üç sofraya birden yetişir.\n\nSoğuk suyla azar azar açın, ayran olur. Pirinçle, naneyle çorbaya çalın. Mantının üstüne sürün, pul biberli yağı gezdirin. Kendi tuzu var; yemeğe tuz atmadan önce tadına bakın.\n\nDördüncüsü ne olsun?\n\n#tuzluyoğurt #ayran #yoğurtçorbası #mantı #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "sicak-ekmek",
+    "zaman": "2026-12-27T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/sicak-ekmek/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "torba-kuru-fasulye",
+    "zaman": "2026-12-27T12:30:00+03:00",
+    "tur": "gonderi",
+    "medya": [
+      "paylasim/medya/torba-kuru-fasulye/gonderi.jpg"
+    ],
+    "metin": "Kuru fasulye torbası: kuru fasulye, domates salçası, yanına da ata tohumu pirinç. Turşu sizden.\n\nFasulye bu gece suya girsin, en az sekiz saat beklesin; o suyu dökün. Salçayı önce yağda bir iki dakika çevirin. Tuzu en sona bırakın, kabuğu sert kalmasın.\n\nSizde kuru pilavın üstüne mi, yanına mı?\n\n#kurufasulye #pilav #evyemekleri #kışyemekleri #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "sorulan-tam-bugday-ekmegi",
+    "zaman": "2026-12-27T16:30:00+03:00",
+    "tur": "hikaye",
+    "medya": [
+      "paylasim/medya/sorulan-tam-bugday-ekmegi/hikaye.jpg"
+    ],
+    "metin": "",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
+    "id": "sofra-yilbasi",
+    "zaman": "2026-12-27T19:30:00+03:00",
+    "tur": "reels",
+    "medya": [
+      "paylasim/medya/sofra-yilbasi/reels.mp4"
+    ],
+    "kapak": "paylasim/medya/sofra-yilbasi/reels_kapak.jpg",
+    "metin": "Yaprak sarmaya, firik pilava, kuru domates mezeye, nar ekşisi salataya. Tatlısı tel kadayıf, bardakta üzüm şerbeti.\n\nYılbaşı sofrasında bir yer boş kaldı. Sizce ne eksik? Yorumlara yazın.\n\n#yılbaşı #yılbaşısofrası #sarma #meze #yöreselürünler",
+    "platformlar": [
+      "instagram",
+      "facebook"
+    ]
+  },
+  {
     "id": "sakla-zeytinyagi",
     "zaman": "2026-12-28T10:00:00+03:00",
     "tur": "hikaye",
@@ -209,7 +481,7 @@
     "medya": [
       "paylasim/medya/sozluk-salamura/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 1: salamura.\n\nTuzlu su demek. Bir de zeytinin, asma yaprağının, kekiğin kışı geçirdiği yer. Tek kuralı var: içindekiler suyun üstünde kalmayacak, hava alan tane bozulur.\n\nSizin kilerde salamurada ne var?\n\n#salamura #zeytin #asmayaprağı #kışhazırlığı #yöreselürünler",
+    "metin": "Yöresel sözlük, 2: salamura.\n\nTuzlu su demek. Bir de zeytinin, asma yaprağının, kekiğin kışı geçirdiği yer. Tek kuralı var: içindekiler suyun üstünde kalmayacak, hava alan tane bozulur.\n\nSizin kilerde salamurada ne var?\n\n#salamura #zeytin #asmayaprağı #kışhazırlığı #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -591,7 +863,7 @@
     "medya": [
       "paylasim/medya/sozluk-sumak/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 2: sumak.\n\nSumak ağacının kurutulup öğütülen meyvesi. Limonun yerini tutar ama ekşiliği daha yumuşak, daha meyvemsidir. Soğan salatasına, kebaba, mercimek köftesine serpilir.\n\nSizde en çok nereye gider?\n\n#sumak #baharat #soğansalatası #mutfakipuçları #yöreselürünler",
+    "metin": "Yöresel sözlük, 3: sumak.\n\nSumak ağacının kurutulup öğütülen meyvesi. Limonun yerini tutar ama ekşiliği daha yumuşak, daha meyvemsidir. Soğan salatasına, kebaba, mercimek köftesine serpilir.\n\nSizde en çok nereye gider?\n\n#sumak #baharat #soğansalatası #mutfakipuçları #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -973,7 +1245,7 @@
     "medya": [
       "paylasim/medya/sozluk-surk/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 3: sürk.\n\nHatay’dan. Çökelek peyniri kırmızı biber, kekik ve kimyonla yoğrulur, elde şekil verilir. Tanesi serttir, rendelenir de; yağda bekleyeni daha yumuşaktır, ekmeğin üstünde ezilir.\n\nDaha önce tattınız mı?\n\n#sürk #çökelek #hatay #kahvaltı #yöreselürünler",
+    "metin": "Yöresel sözlük, 4: sürk.\n\nHatay’dan. Çökelek peyniri kırmızı biber, kekik ve kimyonla yoğrulur, elde şekil verilir. Tanesi serttir, rendelenir de; yağda bekleyeni daha yumuşaktır, ekmeğin üstünde ezilir.\n\nDaha önce tattınız mı?\n\n#sürk #çökelek #hatay #kahvaltı #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -1355,7 +1627,7 @@
     "medya": [
       "paylasim/medya/sozluk-soguk-sikim/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 4: soğuk sıkım.\n\nZeytinin ısı verilmeden preslenmesi. En iyi yeri çiğ: salatanın, humusun, çorbanın üstüne son anda gezdirin. Kızartmaya vermeyin, karakterini orada kaybeder.\n\nSiz son dokunuşu neyle yaparsınız?\n\n#soğuksıkım #zeytinyağı #erkenhasat #salata #yöreselürünler",
+    "metin": "Yöresel sözlük, 5: soğuk sıkım.\n\nZeytinin ısı verilmeden preslenmesi. En iyi yeri çiğ: salatanın, humusun, çorbanın üstüne son anda gezdirin. Kızartmaya vermeyin, karakterini orada kaybeder.\n\nSiz son dokunuşu neyle yaparsınız?\n\n#soğuksıkım #zeytinyağı #erkenhasat #salata #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -1737,7 +2009,7 @@
     "medya": [
       "paylasim/medya/sozluk-zahter/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 5: zahter.\n\nHatay ve çevresinde yetişen, kekikgillerden bir bitki. Kurutulup öğütülür; tadı kekiğe yakın ama daha yumuşaktır. Ekmek önce zeytinyağına, sonra zahtere.\n\nSiz karıştırıp mı banarsınız, ayrı ayrı mı?\n\n#zahter #hatay #kahvaltı #zeytinyağı #yöreselürünler",
+    "metin": "Yöresel sözlük, 6: zahter.\n\nHatay ve çevresinde yetişen, kekikgillerden bir bitki. Kurutulup öğütülür; tadı kekiğe yakın ama daha yumuşaktır. Ekmek önce zeytinyağına, sonra zahtere.\n\nSiz karıştırıp mı banarsınız, ayrı ayrı mı?\n\n#zahter #hatay #kahvaltı #zeytinyağı #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -2119,7 +2391,7 @@
     "medya": [
       "paylasim/medya/sozluk-isot/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 6: isot.\n\nUrfa yöresinde kırmızı biber güneşte kurutulur, gece terletilir. Rengi bu yüzden koyu bordodur. Acısı ağızda hemen patlamaz, yavaş yavaş gelir, arkasında tütsülü bir tat bırakır.\n\n“Acı değil” diye kandırılan oldu mu?\n\n#isot #urfa #çiğköfte #baharat #yöreselürünler",
+    "metin": "Yöresel sözlük, 7: isot.\n\nUrfa yöresinde kırmızı biber güneşte kurutulur, gece terletilir. Rengi bu yüzden koyu bordodur. Acısı ağızda hemen patlamaz, yavaş yavaş gelir, arkasında tütsülü bir tat bırakır.\n\n“Acı değil” diye kandırılan oldu mu?\n\n#isot #urfa #çiğköfte #baharat #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -2428,11 +2700,11 @@
     ]
   },
   {
-    "id": "aksama-tavuk-sote",
+    "id": "aksama-firin-sebze",
     "zaman": "2027-02-10T16:00:00+03:00",
     "tur": "hikaye",
     "medya": [
-      "paylasim/medya/aksama-tavuk-sote/hikaye.jpg"
+      "paylasim/medya/aksama-firin-sebze/hikaye.jpg"
     ],
     "metin": "",
     "platformlar": [
@@ -2501,7 +2773,7 @@
     "medya": [
       "paylasim/medya/sozluk-kadayif/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 7: kadayıf.\n\nİnce tel hâlinde dökülüp kurutulan hamur. Eritilmiş yağla ovulur; yağ her tele değerse çıtır olur, değmezse kuru kalır. Künefe de, tel kadayıf tatlısı da bundan yapılır.\n\nİftardan sonra sizde hangisi olur?\n\n#kadayıf #telkadayıf #künefe #ramazantatlıları #yöreselürünler",
+    "metin": "Yöresel sözlük, 8: kadayıf.\n\nİnce tel hâlinde dökülüp kurutulan hamur. Eritilmiş yağla ovulur; yağ her tele değerse çıtır olur, değmezse kuru kalır. Künefe de, tel kadayıf tatlısı da bundan yapılır.\n\nİftardan sonra sizde hangisi olur?\n\n#kadayıf #telkadayıf #künefe #ramazantatlıları #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -2877,13 +3149,13 @@
     ]
   },
   {
-    "id": "sozluk-sade-yag",
+    "id": "sozluk-tarhana",
     "zaman": "2027-02-18T20:30:00+03:00",
     "tur": "gonderi",
     "medya": [
-      "paylasim/medya/sozluk-sade-yag/gonderi.jpg"
+      "paylasim/medya/sozluk-tarhana/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 8: sade yağ.\n\nTereyağı kaynatılır, süt proteininden ve suyundan ayrılır. Geriye kalan yağ dayanıklıdır, yüksek ısıda tereyağı gibi çabuk yanmaz. Pilava, hamur işine, kavurmaya girer; kızdırılıp çorbanın üstüne gezdirilir.\n\nSizde pilav neyle pişer?\n\n#sadeyağ #tereyağı #pilav #mutfakipuçları #yöreselürünler",
+    "metin": "Yöresel sözlük, 9: tarhana.\n\nYoğurt, un ve sebze mayalanır, kurutulur, öğütülür. Ekşiliği mayasından gelir. Önce soğuk suda ezin, sonra karıştırarak kaynatın; topaklanmaz.\n\nSizin evde tarhana kimin tarifiyle pişer?\n\n#tarhana #tarhanaçorbası #çorba #geleneksel #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -3265,7 +3537,7 @@
     "medya": [
       "paylasim/medya/sozluk-hosaf/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 9: hoşaf.\n\nKuru meyve suda kaynar, soğur, kaşıkla içilir. Siyah üzümle yapılanı daha az tatlı, daha yoğundur. Sahurda pilavın yanına, iftarda yemeğin üstüne.\n\nSizin hoşafınız üzümlü mü, kayısılı mı?\n\n#hoşaf #sahur #ramazan #kuruüzüm #yöreselürünler",
+    "metin": "Yöresel sözlük, 10: hoşaf.\n\nKuru meyve suda kaynar, soğur, kaşıkla içilir. Siyah üzümle yapılanı daha az tatlı, daha yoğundur. Sahurda pilavın yanına, iftarda yemeğin üstüne.\n\nSizin hoşafınız üzümlü mü, kayısılı mı?\n\n#hoşaf #sahur #ramazan #kuruüzüm #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -3647,7 +3919,7 @@
     "medya": [
       "paylasim/medya/sozluk-serbet/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 10: şerbet.\n\nİki anlamı var. Birincisi içilir: meyve suyu şekerle kaynatılıp koyulaşır, soğuk suyla açılır, buzla servis edilir. İkincisi dökülür: baklavanın üstüne.\n\nSiz ilk hangisini düşündünüz?\n\n#şerbet #üzümşerbeti #baklava #ramazan #yöreselürünler",
+    "metin": "Yöresel sözlük, 11: şerbet.\n\nİki anlamı var. Birincisi içilir: meyve suyu şekerle kaynatılıp koyulaşır, soğuk suyla açılır, buzla servis edilir. İkincisi dökülür: baklavanın üstüne.\n\nSiz ilk hangisini düşündünüz?\n\n#şerbet #üzümşerbeti #baklava #ramazan #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -4025,7 +4297,7 @@
     "medya": [
       "paylasim/medya/sozluk-bayram/gonderi.jpg"
     ],
-    "metin": "Yöresel sözlük, 11: bayram.\n\nKapının susmadığı, çayın bitmediği üç gün. Bir de baklavanın son dilimi için verilen nezaket yarışı.\n\nSon dilimi bu bayram kim aldı?\n\n#ramazanbayramı #bayram #baklava #bayramsofrası #yöreselürünler",
+    "metin": "Yöresel sözlük, 12: bayram.\n\nKapının susmadığı, çayın bitmediği üç gün. Bir de baklavanın son dilimi için verilen nezaket yarışı.\n\nSon dilimi bu bayram kim aldı?\n\n#ramazanbayramı #bayram #baklava #bayramsofrası #yöreselürünler",
     "platformlar": [
       "instagram",
       "facebook"
@@ -4306,278 +4578,6 @@
       "paylasim/medya/siyah-mi-yesil-mi/gonderi_5.jpg"
     ],
     "metin": "Siyah mı, yeşil mi? Fark, zeytinin ne zaman toplandığında.\n\nYeşil olan olgunlaşmadan toplanır; dokusu diri, tadı keskindir. Siyah olan dalında olgunlaşıp kararır; daha yumuşak, tadı tatlımsıdır, tuzu genelde daha az hissedilir.\n\nKahvaltı tabağınızda hangisi önce biter?\n\n#zeytin #siyahzeytin #yeşilzeytin #kahvaltı #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "dogru-yanlis-firik",
-    "zaman": "2027-03-17T10:00:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/dogru-yanlis-firik/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "not-tabak-gelir",
-    "zaman": "2027-03-17T12:30:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/not-tabak-gelir/gonderi.jpg"
-    ],
-    "metin": "Bizde kapıdan giren aç sayılır.\n\n“Yedim de geldim” cümlesinin geçerliliği yoktur. Tabak dolar, biter, bir daha dolar.\n\nSizi en çok kim doyurur?\n\n#sofra #misafir #evyemekleri #mutfakhalleri #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "aksama-firin-sebze",
-    "zaman": "2027-03-17T16:30:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/aksama-firin-sebze/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "susam-nasil-kavrulur",
-    "zaman": "2027-03-17T19:30:00+03:00",
-    "tur": "reels",
-    "medya": [
-      "paylasim/medya/susam-nasil-kavrulur/reels.mp4"
-    ],
-    "kapak": "paylasim/medya/susam-nasil-kavrulur/reels_kapak.jpg",
-    "metin": "Çiğ susamın tadı yumuşaktır. Kavrulunca başka bir şeye dönüşür.\n\n1. Tavaya yağ koymayın.\n2. Durmadan karıştırın, birkaç dakika yeter.\n3. Cevizimsi koku gelince ateşten alın.\n\nSimidin ve poğaçanın üstüne, salataya, tahinli tatlılara.\n\nSiz en çok neye serpersiniz?\n\n#susam #poğaça #simit #mutfakipuçları #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "bal-mi-recel-mi",
-    "zaman": "2027-03-18T10:00:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/bal-mi-recel-mi/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "nasil-kuru-nane",
-    "zaman": "2027-03-18T12:30:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/nasil-kuru-nane/gonderi_1.jpg",
-      "paylasim/medya/nasil-kuru-nane/gonderi_2.jpg",
-      "paylasim/medya/nasil-kuru-nane/gonderi_3.jpg",
-      "paylasim/medya/nasil-kuru-nane/gonderi_4.jpg",
-      "paylasim/medya/nasil-kuru-nane/gonderi_5.jpg"
-    ],
-    "metin": "Nanenin tavadaki işi bir iki saniye sürer.\n\nYaprak kurur, ufalanır, serinliği içinde kalır. Kızgın tereyağına atın, kokusu çıkınca ocaktan alın; fazla durursa acılaşır.\n\nSiz naneyi hangi çorbaya gezdirirsiniz?\n\n#nane #kurunane #çorba #evyemekleri #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "sayi-pirinc",
-    "zaman": "2027-03-18T16:30:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/sayi-pirinc/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "sozluk-tarhana",
-    "zaman": "2027-03-18T19:30:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/sozluk-tarhana/gonderi.jpg"
-    ],
-    "metin": "Yöresel sözlük, 12: tarhana.\n\nYoğurt, un ve sebze mayalanır, kurutulur, öğütülür. Ekşiliği mayasından gelir. Önce soğuk suda ezin, sonra karıştırarak kaynatın; topaklanmaz.\n\nSizin evde tarhana kimin tarifiyle pişer?\n\n#tarhana #tarhanaçorbası #çorba #geleneksel #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "menu-bahar-sofrasi",
-    "zaman": "2027-03-19T10:00:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/menu-bahar-sofrasi/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "farkli-zeytin-uzum",
-    "zaman": "2027-03-19T12:30:00+03:00",
-    "tur": "reels",
-    "medya": [
-      "paylasim/medya/farkli-zeytin-uzum/reels.mp4"
-    ],
-    "kapak": "paylasim/medya/farkli-zeytin-uzum/reels_kapak.jpg",
-    "metin": "On beş kâse zeytin, bir kâse kuru üzüm.\n\nZeytin parlak ve tuzlu, üzüm buruşuk ve tatlı. Yanlış kâseye uzanan çatal, kahvaltının tadını bir anda değiştirir.\n\nKaç saniyede ayırdınız?\n\n#dikkattesti #bulmaca #siyahzeytin #kuruüzüm #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "yakindan-karabiber",
-    "zaman": "2027-03-19T16:30:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/yakindan-karabiber/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "limon-bitti-sumak",
-    "zaman": "2027-03-19T19:30:00+03:00",
-    "tur": "reels",
-    "medya": [
-      "paylasim/medya/limon-bitti-sumak/reels.mp4"
-    ],
-    "kapak": "paylasim/medya/limon-bitti-sumak/reels_kapak.jpg",
-    "metin": "Limon bitti, misafir kapıda. Ne yapmalı? Sumak serpin.\n\nSumak ekşidir ve limonun yerini tutar, ama ekşiliği daha yumuşak ve meyvemsidir.\n\nSoğan salatasına, kebaba, mercimek köftesine serpin. Ezmenin ve humusun içine de katılır.\n\nSizin soğan salatanızda ne var?\n\n#sumak #soğansalatası #kebap #mutfakipuçları #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "fis-piknik",
-    "zaman": "2027-03-20T10:00:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/fis-piknik/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "bogurtlen-receli",
-    "zaman": "2027-03-20T12:30:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/bogurtlen-receli/gonderi.jpg"
-    ],
-    "metin": "Tatlıyla ekşi arasında: böğürtlen reçeli.\n\nRengi koyu mor. Kahvaltıda ekmeğin üstüne, öğleden sonra yoğurdun içine.\n\nSiz reçelde tatlıyı mı seversiniz, ekşiyi mi?\n\n#böğürtlenreçeli #böğürtlen #reçel #kahvaltı #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "raf-yesil-mercimek",
-    "zaman": "2027-03-20T16:30:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/raf-yesil-mercimek/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "uc-sofra-tuzlu-yogurt",
-    "zaman": "2027-03-20T19:30:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_1.jpg",
-      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_2.jpg",
-      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_3.jpg",
-      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_4.jpg",
-      "paylasim/medya/uc-sofra-tuzlu-yogurt/gonderi_5.jpg"
-    ],
-    "metin": "Tuzlu yoğurt üç sofraya birden yetişir.\n\nSoğuk suyla azar azar açın, ayran olur. Pirinçle, naneyle çorbaya çalın. Mantının üstüne sürün, pul biberli yağı gezdirin. Kendi tuzu var; yemeğe tuz atmadan önce tadına bakın.\n\nDördüncüsü ne olsun?\n\n#tuzluyoğurt #ayran #yoğurtçorbası #mantı #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "bahar-geldi",
-    "zaman": "2027-03-21T09:00:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/bahar-geldi/hikaye.jpg"
-    ],
-    "metin": "",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "sofra-bahce",
-    "zaman": "2027-03-21T11:00:00+03:00",
-    "tur": "reels",
-    "medya": [
-      "paylasim/medya/sofra-bahce/reels.mp4"
-    ],
-    "kapak": "paylasim/medya/sofra-bahce/reels_kapak.jpg",
-    "metin": "Bahar geldi, sofra bahçeye çıktı. Yeşil Gemlik, zahter, zeytinyağı, sürk, salamura kekik, böğürtlen reçeli.\n\nGeriye tek bir şey kaldı. Sizce ne?\n\n#bahçekeyfi #bahar #kahvaltı #zahter #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "torba-piknik",
-    "zaman": "2027-03-21T14:00:00+03:00",
-    "tur": "gonderi",
-    "medya": [
-      "paylasim/medya/torba-piknik/gonderi.jpg"
-    ],
-    "metin": "Piknik torbası: halhalı zeytin, biberli ekmek, üzüm şerbeti. Örtü sizden.\n\nBiberli ekmeği çıkmadan önce tavada birkaç dakika ısıtın, çıtırlığı geri gelir. Şerbeti evde soğuk suyla açıp termosa koyun.\n\nBahar geldi. Nereye kuruyoruz?\n\n#piknik #bahar #biberliekmek #zeytin #yöreselürünler",
-    "platformlar": [
-      "instagram",
-      "facebook"
-    ]
-  },
-  {
-    "id": "sorulan-tam-bugday-ekmegi",
-    "zaman": "2027-03-21T16:30:00+03:00",
-    "tur": "hikaye",
-    "medya": [
-      "paylasim/medya/sorulan-tam-bugday-ekmegi/hikaye.jpg"
-    ],
-    "metin": "",
     "platformlar": [
       "instagram",
       "facebook"
