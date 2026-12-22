@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bu-aksam-tarhana",
+    "zaman": "2026-12-29T10:00:00+03:00",
+    "tur": "hikaye",
+    "medya": ["paylasim/medya/bu-aksam-tarhana/hikaye.jpg"],
+    "metin": "",
+    "platformlar": ["instagram", "facebook"]
+  },
+  {
+    "id": "halhali",
+    "zaman": "2027-01-02T12:00:00+03:00",
+    "tur": "gonderi",
+    "medya": ["paylasim/medya/halhali/gonderi.jpg"],
+    "metin": "Halhalı: Hatay'ın yeşil zeytini.\n\n#halhalızeytin #yeşilzeytin",
+    "platformlar": ["instagram", "facebook"]
+  },
+  {
+    "id": "zahter-mi-kekik-mi",
+    "zaman": "2026-12-29T19:30:00+03:00",
+    "tur": "gonderi",
+    "medya": ["paylasim/medya/zahter-mi-kekik-mi/gonderi_1.jpg", "paylasim/medya/zahter-mi-kekik-mi/gonderi_2.jpg"],
+    "metin": "Zahter ile kekik aynı şey değil. Farkı kaydırınca.\n\n#zahter #kekik",
+    "platformlar": ["instagram", "facebook"]
+  },
+  {
+    "id": "tahin-pekmez",
+    "zaman": "2026-12-28T19:30:00+03:00",
+    "tur": "reels",
+    "medya": ["paylasim/medya/tahin-pekmez/reels.mp4"],
+    "kapak": "paylasim/medya/tahin-pekmez/reels_kapak.jpg",
+    "metin": "Kışın en kısa tarifi.\n\n#tahinpekmez",
+    "platformlar": ["instagram", "facebook"]
+  }
+]
