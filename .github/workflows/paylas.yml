@@ -34,6 +34,11 @@ jobs:
         with:
           # Olay anındaki commit değil dalın son hâli: kuyrukta bekleyen çalışma da güncel durum.json'u görür.
           ref: ${{ github.ref_name }}
+          # Videolar indirilmez: paylaşım dosyaların yalnız adresini verir, Meta onları siteden kendisi alır.
+          sparse-checkout: |
+            /*
+            !/paylasim/medya/
+          sparse-checkout-cone-mode: false
 
       - uses: actions/setup-python@v7
         with:
