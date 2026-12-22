@@ -613,6 +613,50 @@ if __name__ == '__main__':
     unittest.main()
 
 
+class ProvaTesti(unittest.TestCase):
+    """--prova her şeyi yükler ama hiçbir yayın isteği göndermez."""
+
+    TAKVIM = [
+        oge('gecmis', 'hikaye', metin='', zaman='2026-09-22T10:00:00+03:00'),
+        oge('sonraki-hikaye', 'hikaye', metin='', zaman='2026-09-25T10:00:00+03:00'),
+        oge('hikaye', 'hikaye', metin='', zaman='2026-09-23T10:00:00+03:00'),
+        oge('tek', zaman='2026-09-23T12:30:00+03:00'),
+        oge('kaydirmali', medya=['paylasim/medya/a/1.jpg', 'paylasim/medya/a/2.jpg'], zaman='2026-09-24T12:30:00+03:00'),
+        oge('reels', 'reels', kapak='paylasim/medya/a/kapak.jpg', zaman='2026-09-23T19:30:00+03:00'),
+    ]
+
+    def _prova(self, meta):
+        ayar = paylas.Ayar(token=TOKEN, ig_id='IG1', fb_id='SAYFA1')
+        with redirect_stdout(io.StringIO()) as cikti:
+            kod = paylas.prova(self.TAKVIM, ayar, SIMDI, istek=meta, uyu=meta.uyu)
+        return kod, cikti.getvalue()
+
+    def test_yayin_istegi_atmaz(self):
+        meta = SahteMeta()
+        kod, cikti = self._prova(meta)
+        self.assertEqual(kod, 0)
+        for sonek in ('media_publish', 'photo_stories', '/feed'):
+            self.assertEqual(meta.istekler('POST', sonek), [])
+        self.assertEqual({c.veri['published'] for c in meta.istekler('POST', 'SAYFA1/photos')}, {'false'})
+        self.assertEqual([c.veri['upload_phase'] for c in meta.istekler('POST', 'video_reels')], ['start'])
+
+    def test_her_turden_siradaki_iki_platformda_denenir(self):
+        meta = SahteMeta()
+        _, cikti = self._prova(meta)
+        satirlar = cikti.splitlines()
+        self.assertEqual([s.split()[1] for s in satirlar],
+                         [k for k in ('hikaye', 'tek', 'reels', 'kaydirmali') for _ in range(2)])
+        self.assertTrue(all(s.endswith('Meta kabul etti, yayınlanmadı') for s in satirlar))
+        self.assertEqual([c.veri.get('media_type') for c in meta.istekler('POST', 'IG1/media')],
+                         ['STORIES', None, 'REELS', None, None, 'CAROUSEL'])
+        self.assertEqual(len(meta.istekler('POST', 'SAYFA1/photos')), 4)
+
+    def test_meta_reddederse_hata(self):
+        kod, cikti = self._prova(SahteMeta(durumlar={'k3': ['ERROR']}))
+        self.assertEqual(kod, 1)
+        self.assertEqual([s.split()[1] for s in cikti.splitlines() if 'SORUN' in s], ['reels'])
+
+
 class KontrolTesti(unittest.TestCase):
     """--kontrol salt okumadır: yalnız GET atar, kimlikleri doğrular."""
 

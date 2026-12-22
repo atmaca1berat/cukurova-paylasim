@@ -8,6 +8,7 @@ Yalnız standart kütüphane kullanır.
   python paylasim/paylas.py --kuru --simdi 2026-09-22T20:31:00+03:00   belirli bir anı dener
   python paylasim/paylas.py --dogrula   paylasim/takvim.json'u denetler; hata varsa çıkış kodu 1
   python paylasim/paylas.py --kontrol   salt okuma: Sayfa/Instagram kimliklerini ve erişimi gösterir
+  python paylasim/paylas.py --prova     her türden sıradaki paylaşımı Meta'ya yükler ama yayınlamaz
   python paylasim/paylas.py --birlestir ONCE SONRA   (iş akışı kullanır: durum kayıtlarını birleştirir)
 
 Ortam: META_TOKEN (gizli), IG_KULLANICI_ID, FB_SAYFA_ID, SITE_KOKU, GRAPH_SURUM,
@@ -335,6 +336,22 @@ class Graph:
         if durum.get('video_status') in ('error', 'expired'):
             raise IslemeHatasi(f'Reels durumu: {durum["video_status"]}')
         return durum.get('video_status') == 'ready' or (durum.get('publishing_phase') or {}).get('status') == 'complete'
+
+
+class ProvaBitti(Exception):
+    """Prova yayın isteğine geldi ve onu göndermedi."""
+
+
+class Prova(Graph):
+    """Yayına kadarki her adımı gerçekten yapar, yayın isteğini göndermez. Yüklenenler kimseye görünmez."""
+
+    def post(self, yol: str, veri: dict, token: str = '') -> dict:
+        if yol.endswith(('/media_publish', '/photo_stories', '/feed')) or veri.get('upload_phase') == 'finish':
+            raise ProvaBitti
+        if veri.get('published') == 'true':  # Facebook'ta tek görsel yüklenirken yayınlanır; burada gizli yüklenir
+            super().post(yol, {**veri, 'published': 'false'}, token)
+            raise ProvaBitti
+        return super().post(yol, veri, token)
 
 
 # ── Zamanlayıcı ──────────────────────────────────────────────────────────
@@ -713,11 +730,37 @@ def kontrol(ayar: Ayar, graph: Graph | None = None) -> int:
     return 1 if sorun else 0
 
 
+def prova(takvim: list, ayar: Ayar, simdi: datetime, istek=None, uyu=None) -> int:
+    """Hikâye, tek görsel, kaydırmalı ve Reels'in sıradaki birer örneğini iki platformda da dener.
+    Yayın iznini ve Meta'nın dosyaları kabul ettiğini gösterir; durum.json'a dokunmaz."""
+    graph = Prova(ayar, istek, uyu)
+    ornekler: dict[tuple, dict] = {}
+    for oge in sorted((o for o in takvim if zaman_oku(o['zaman']) > simdi), key=lambda o: zaman_oku(o['zaman'])):
+        ornekler.setdefault((oge['tur'], len(oge['medya']) > 1), oge)
+    sorun = False
+    for oge in ornekler.values():
+        urller = [medya_url(ayar.site, yol) for yol in oge['medya']]
+        kapak = medya_url(ayar.site, oge['kapak']) if oge.get('kapak') else None
+        for platform in oge['platformlar']:
+            on = f'[prova] {oge["id"]} ({tarif(oge)}) → {platform}'
+            try:
+                graph.paylas(platform, oge, urller, kapak, {}, lambda *_: None)
+            except ProvaBitti:
+                log(f'{on}: Meta kabul etti, yayınlanmadı')
+            except DurdurHatasi:
+                raise
+            except Exception as hata:
+                log(f'{on}: SORUN: {hata}')
+                sorun = True
+    return 1 if sorun else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description='Çukurova’dan Yöresel zamanlanmış Instagram / Facebook paylaşımı')
     ap.add_argument('--kuru', action='store_true', help="istek atmadan ne yapacağını yazar; durum.json'a dokunmaz")
     ap.add_argument('--dogrula', action='store_true', help="takvim.json'u denetler; hata varsa çıkış kodu 1")
     ap.add_argument('--kontrol', action='store_true', help='salt okuma: Sayfa/Instagram kimliklerini ve erişimi gösterir')
+    ap.add_argument('--prova', action='store_true', help="her türden sıradaki paylaşımı Meta'ya yükler ama yayınlamaz")
     ap.add_argument('--simdi', metavar='ZAMAN', help='yalnız --kuru ile: "şimdi" yerine bu ISO 8601 zamanı kullan')
     ap.add_argument('--birlestir', nargs=2, type=Path, metavar=('ONCE', 'SONRA'),
                     help="iş akışı için: çalışmanın yeni kayıtlarını paylasim/durum.json'un üstüne uygular")
@@ -757,6 +800,8 @@ def main(argv: list[str] | None = None) -> int:
         if not arg.kuru and not ayar.token:
             log('META_TOKEN tanımlı değil (GitHub: Settings > Secrets and variables > Actions).')
             return 1
+        if arg.prova:
+            return prova(takvim, ayar, simdi)
         log(f'{"[kuru] " if arg.kuru else ""}şimdi {simdi.astimezone(TR).isoformat(timespec="minutes")}, '
             f'takvimde {len(takvim)} öğe')
         sorun = calistir(takvim, durum, ayar, simdi, kuru=arg.kuru, kaydet=lambda d: json_yaz(durum_yolu, d))

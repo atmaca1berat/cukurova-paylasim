@@ -11,9 +11,9 @@ on:
   workflow_dispatch:
     inputs:
       islem:
-        description: 'kontrol: salt okuma bağlantı testi · kuru: istek atmadan ne yapacağını yazar · paylas: gerçek paylaşım'
+        description: "kontrol: salt okuma bağlantı testi · kuru: istek atmadan ne yapacağını yazar · prova: Meta'ya yükler, yayınlamaz · paylas: gerçek paylaşım"
         type: choice
-        options: [kontrol, kuru, paylas]
+        options: [kontrol, kuru, prova, paylas]
         default: kontrol
 
 permissions:
@@ -60,6 +60,7 @@ jobs:
           case "${{ inputs.islem }}" in
             kontrol) python paylasim/paylas.py --kontrol ;;
             kuru)    python paylasim/paylas.py --kuru ;;
+            prova)   python paylasim/paylas.py --prova ;;
             *)  # zamanlanmış çalışma ya da elle "paylas"
               if [ "$PAYLASIM" = acik ]; then python paylasim/paylas.py
               else echo "PAYLASIM değişkeni 'acik' değil; hiçbir şey paylaşılmadı."; fi ;;
