@@ -1,1 +1,17 @@
-{}
+{
+  "dogru-yanlis-firik": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1797301701361551",
+      "zaman": "2026-12-23T10:01:14+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17950882827381996",
+      "medya_id": "18115388822253930",
+      "zaman": "2026-12-23T10:01:07+03:00"
+    }
+  }
+}
