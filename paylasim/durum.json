@@ -43,5 +43,21 @@
       "medya_id": "18190113940423350",
       "zaman": "2026-12-23T12:31:05+03:00"
     }
+  },
+  "susam-nasil-kavrulur": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "122102617899590730",
+      "video_id": "2328151641374206",
+      "zaman": "2026-12-23T19:31:57+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17950947699381996",
+      "medya_id": "18122803535586902",
+      "zaman": "2026-12-23T19:31:30+03:00"
+    }
   }
 }
