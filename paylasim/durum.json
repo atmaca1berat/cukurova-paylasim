@@ -1,4 +1,19 @@
 {
+  "aksama-tavuk-sote": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1904780487802264",
+      "zaman": "2026-12-23T16:30:47+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17950928025381996",
+      "medya_id": "18090126824326527",
+      "zaman": "2026-12-23T16:30:40+03:00"
+    }
+  },
   "dogru-yanlis-firik": {
     "facebook": {
       "deneme": 1,
