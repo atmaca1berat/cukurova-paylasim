@@ -75,6 +75,21 @@
       "zaman": "2026-12-23T12:31:05+03:00"
     }
   },
+  "sayi-pirinc": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1499867292350374",
+      "zaman": "2026-12-24T16:30:46+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951067666381996",
+      "medya_id": "18134637910648423",
+      "zaman": "2026-12-24T16:30:40+03:00"
+    }
+  },
   "susam-nasil-kavrulur": {
     "facebook": {
       "deneme": 1,
