@@ -90,6 +90,21 @@
       "zaman": "2026-12-24T16:30:40+03:00"
     }
   },
+  "sozluk-sade-yag": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122103579015590730",
+      "zaman": "2026-12-24T19:30:48+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951096100381996",
+      "medya_id": "17960489391320023",
+      "zaman": "2026-12-24T19:30:43+03:00"
+    }
+  },
   "susam-nasil-kavrulur": {
     "facebook": {
       "deneme": 1,
