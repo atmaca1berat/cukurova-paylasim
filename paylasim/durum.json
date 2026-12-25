@@ -75,6 +75,21 @@
       "zaman": "2026-12-25T10:00:54+03:00"
     }
   },
+  "nasil-kuru-nane": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122104190049590730",
+      "zaman": "2026-12-25T12:31:21+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951204670381996",
+      "medya_id": "17953127031073715",
+      "zaman": "2026-12-25T12:31:06+03:00"
+    }
+  },
   "not-tabak-gelir": {
     "facebook": {
       "deneme": 1,
