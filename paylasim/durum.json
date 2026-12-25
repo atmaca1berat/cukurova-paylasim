@@ -150,5 +150,20 @@
       "medya_id": "18122803535586902",
       "zaman": "2026-12-23T19:31:30+03:00"
     }
+  },
+  "yakindan-karabiber": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1501413652079735",
+      "zaman": "2026-12-25T16:30:49+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951232417381996",
+      "medya_id": "17925375735544187",
+      "zaman": "2026-12-25T16:30:43+03:00"
+    }
   }
 }
