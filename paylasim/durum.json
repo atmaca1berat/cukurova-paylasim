@@ -151,6 +151,21 @@
       "zaman": "2026-12-23T12:31:05+03:00"
     }
   },
+  "raf-yesil-mercimek": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1758892862541192",
+      "zaman": "2026-12-26T16:30:51+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951445582381996",
+      "medya_id": "18033434348929445",
+      "zaman": "2026-12-26T16:30:43+03:00"
+    }
+  },
   "sayi-pirinc": {
     "facebook": {
       "deneme": 1,
