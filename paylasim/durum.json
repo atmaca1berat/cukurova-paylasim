@@ -196,6 +196,22 @@
       "zaman": "2026-12-27T10:00:54+03:00"
     }
   },
+  "sofra-yilbasi": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "122106212733590730",
+      "video_id": "1494269618792214",
+      "zaman": "2026-12-27T19:32:00+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951749029381996",
+      "medya_id": "18124184222091501",
+      "zaman": "2026-12-27T19:31:32+03:00"
+    }
+  },
   "sorulan-tam-bugday-ekmegi": {
     "facebook": {
       "deneme": 1,
