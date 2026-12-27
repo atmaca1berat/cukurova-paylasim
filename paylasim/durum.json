@@ -181,6 +181,21 @@
       "zaman": "2026-12-24T16:30:40+03:00"
     }
   },
+  "sicak-ekmek": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1818254322574419",
+      "zaman": "2026-12-27T10:01:01+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951662587381996",
+      "medya_id": "18036663209879654",
+      "zaman": "2026-12-27T10:00:54+03:00"
+    }
+  },
   "sozluk-sade-yag": {
     "facebook": {
       "deneme": 1,
