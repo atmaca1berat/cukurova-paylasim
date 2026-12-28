@@ -1,4 +1,19 @@
 {
+  "aksama-mercimek-corbasi": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1198435785907640",
+      "zaman": "2026-12-28T16:30:48+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952044547381996",
+      "medya_id": "18116919734237218",
+      "zaman": "2026-12-28T16:30:41+03:00"
+    }
+  },
   "aksama-tavuk-sote": {
     "facebook": {
       "deneme": 1,
