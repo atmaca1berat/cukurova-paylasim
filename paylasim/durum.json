@@ -166,6 +166,21 @@
       "zaman": "2026-12-26T16:30:43+03:00"
     }
   },
+  "sakla-zeytinyagi": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1164121236252842",
+      "zaman": "2026-12-28T10:00:56+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951938254381996",
+      "medya_id": "18013434483006827",
+      "zaman": "2026-12-28T10:00:49+03:00"
+    }
+  },
   "sayi-pirinc": {
     "facebook": {
       "deneme": 1,
