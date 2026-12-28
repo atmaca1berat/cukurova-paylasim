@@ -106,6 +106,21 @@
       "zaman": "2026-12-25T19:32:36+03:00"
     }
   },
+  "malzeme-nar-eksisi": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122106460125590730",
+      "zaman": "2026-12-28T12:31:07+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17951971929381996",
+      "medya_id": "18129900220932641",
+      "zaman": "2026-12-28T12:31:02+03:00"
+    }
+  },
   "menu-yilin-son-cumasi": {
     "facebook": {
       "deneme": 1,
