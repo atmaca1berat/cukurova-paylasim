@@ -241,6 +241,22 @@
       "zaman": "2026-12-24T16:30:40+03:00"
     }
   },
+  "secim-kahvalti": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "122106834471590730",
+      "video_id": "30163956796550878",
+      "zaman": "2026-12-29T12:32:40+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952256704381996",
+      "medya_id": "18154518247564602",
+      "zaman": "2026-12-29T12:31:53+03:00"
+    }
+  },
   "sicak-ekmek": {
     "facebook": {
       "deneme": 1,
