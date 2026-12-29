@@ -59,6 +59,21 @@
       "zaman": "2026-12-26T12:30:40+03:00"
     }
   },
+  "bu-aksam-tarhana": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1512608570816501",
+      "zaman": "2026-12-29T10:00:50+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952235044381996",
+      "medya_id": "18102733769402081",
+      "zaman": "2026-12-29T10:00:43+03:00"
+    }
+  },
   "dogru-yanlis-firik": {
     "facebook": {
       "deneme": 1,
