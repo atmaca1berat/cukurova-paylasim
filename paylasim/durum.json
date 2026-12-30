@@ -211,6 +211,21 @@
       "zaman": "2026-12-23T12:31:05+03:00"
     }
   },
+  "not-uc-kimyon": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122107202541590730",
+      "zaman": "2026-12-30T12:30:43+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952402927381996",
+      "medya_id": "18673524127022638",
+      "zaman": "2026-12-30T12:30:38+03:00"
+    }
+  },
   "raf-yesil-mercimek": {
     "facebook": {
       "deneme": 1,
