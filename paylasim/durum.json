@@ -318,6 +318,21 @@
       "zaman": "2026-12-30T19:31:30+03:00"
     }
   },
+  "sayi-bulgur": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1541029164658110",
+      "zaman": "2026-12-31T16:30:30+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952578403381996",
+      "medya_id": "17919469377288163",
+      "zaman": "2026-12-31T16:30:22+03:00"
+    }
+  },
   "sayi-pirinc": {
     "facebook": {
       "deneme": 1,
