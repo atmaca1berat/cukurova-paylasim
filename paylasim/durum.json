@@ -119,6 +119,22 @@
       "zaman": "2026-12-30T10:00:45+03:00"
     }
   },
+  "farkli-fistik-mercimek": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "122107562409590730",
+      "video_id": "1199642776094471",
+      "zaman": "2026-12-31T12:31:55+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952546360381996",
+      "medya_id": "18084557627427114",
+      "zaman": "2026-12-31T12:31:31+03:00"
+    }
+  },
   "farkli-zeytin-uzum": {
     "facebook": {
       "deneme": 1,
