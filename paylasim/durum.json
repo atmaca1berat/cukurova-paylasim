@@ -440,6 +440,21 @@
       "zaman": "2026-12-24T19:30:43+03:00"
     }
   },
+  "sozluk-salamura": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122107690875590730",
+      "zaman": "2026-12-31T19:30:45+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952613995381996",
+      "medya_id": "18404838247300063",
+      "zaman": "2026-12-31T19:30:41+03:00"
+    }
+  },
   "susam-nasil-kavrulur": {
     "facebook": {
       "deneme": 1,
