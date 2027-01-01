@@ -242,6 +242,21 @@
       "zaman": "2026-12-25T12:31:06+03:00"
     }
   },
+  "nasil-tahin": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122107961205590730",
+      "zaman": "2027-01-01T12:31:09+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952781248381996",
+      "medya_id": "18108964673661987",
+      "zaman": "2027-01-01T12:30:55+03:00"
+    }
+  },
   "not-tabak-gelir": {
     "facebook": {
       "deneme": 1,
