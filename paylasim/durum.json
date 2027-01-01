@@ -197,6 +197,21 @@
       "zaman": "2026-12-28T12:31:02+03:00"
     }
   },
+  "menu-yilbasinin-ertesi": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "940836879055317",
+      "zaman": "2027-01-01T10:00:47+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952763914381996",
+      "medya_id": "18133599335511248",
+      "zaman": "2027-01-01T10:00:40+03:00"
+    }
+  },
   "menu-yilin-son-cumasi": {
     "facebook": {
       "deneme": 1,
