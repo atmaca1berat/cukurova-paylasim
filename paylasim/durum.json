@@ -333,6 +333,21 @@
       "zaman": "2026-12-30T12:30:38+03:00"
     }
   },
+  "raf-tarcin": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1166598306373142",
+      "zaman": "2027-01-02T16:30:49+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952955935381996",
+      "medya_id": "18160106293535859",
+      "zaman": "2027-01-02T16:30:41+03:00"
+    }
+  },
   "raf-yesil-mercimek": {
     "facebook": {
       "deneme": 1,
