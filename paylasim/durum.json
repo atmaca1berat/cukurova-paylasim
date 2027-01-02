@@ -197,6 +197,21 @@
       "zaman": "2026-12-26T10:00:48+03:00"
     }
   },
+  "halhali": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122108258811590730",
+      "zaman": "2027-01-02T12:30:42+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952930168381996",
+      "medya_id": "18093848429699726",
+      "zaman": "2027-01-02T12:30:36+03:00"
+    }
+  },
   "limon-bitti-sumak": {
     "facebook": {
       "deneme": 1,
