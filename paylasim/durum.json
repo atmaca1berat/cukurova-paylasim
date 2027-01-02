@@ -593,6 +593,21 @@
       "zaman": "2026-12-27T12:30:42+03:00"
     }
   },
+  "uc-sofra-kimyon": {
+    "facebook": {
+      "deneme": 1,
+      "durum": "tamam",
+      "medya_id": "1571592889369670_122108364927590730",
+      "zaman": "2027-01-02T19:31:09+03:00"
+    },
+    "instagram": {
+      "deneme": 1,
+      "durum": "tamam",
+      "konteyner": "17952972717381996",
+      "medya_id": "18116410031221363",
+      "zaman": "2027-01-02T19:30:55+03:00"
+    }
+  },
   "uc-sofra-tuzlu-yogurt": {
     "facebook": {
       "deneme": 1,
